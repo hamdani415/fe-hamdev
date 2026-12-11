@@ -120,7 +120,7 @@ export default function Opening({
                     transition={{ duration: .8 }}
                     className="text-xs uppercase tracking-[.45em] text-sky-700"
                 >
-                    Beach Wedding
+                  
                 </motion.p>
 
                 <motion.h1

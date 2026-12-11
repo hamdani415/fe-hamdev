@@ -41,17 +41,17 @@ export default function StartingPrice() {
             <div className="flex items-center gap-3">
 
               <span className="text-2xl text-gray-400 line-through">
-                Rp129.000
+                Rp99.000
               </span>
 
               <span className="rounded-full bg-red-100 px-3 py-1 text-sm font-semibold text-red-600">
-                Hemat 40%
+                Hemat 65%
               </span>
 
             </div>
 
             <h3 className="mt-2 text-6xl font-extrabold text-yellow-600">
-              Rp79.000
+              Rp35.000
             </h3>
 
           </div>
