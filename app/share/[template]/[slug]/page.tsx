@@ -13,7 +13,7 @@ export default function SharePage() {
   const [guest, setGuest] = useState("");
 
   const baseUrl =
-    process.env.NEXT_PUBLIC_APP_URL || "";
+    process.env.NEXT_PUBLIC_APP_URL || "https://hamdev.id";
 
   const invitationLink = useMemo(() => {
     return `${baseUrl}/undangan/${template}/${slug}?to=${encodeURIComponent(
