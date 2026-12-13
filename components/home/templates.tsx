@@ -1,5 +1,6 @@
 "use client";
 
+import { image } from "framer-motion/client";
 import TemplateCard from "../template/templateCard";
 
 const templates = [
@@ -13,6 +14,11 @@ const templates = [
     image: "/image/srinity/sakura.webp",
     demo: "/demo/sakura?to=yogi",
   },
+   {
+    title : "Minimalis",
+    image : "/image/srinity/minimalis.webp",
+     demo: "/demo/minimalis?to=yogi",
+  },
   {
     title: "Noir",
     image: "/image/srinity/noir.webp",
@@ -23,6 +29,7 @@ const templates = [
     image: "/image/srinity/ocean.webp",
     demo: "/demo/ocean?to=yogi",
   },
+ 
 ];
 
 export default function Templates() {
