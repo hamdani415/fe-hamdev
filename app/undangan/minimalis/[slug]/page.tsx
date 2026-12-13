@@ -42,20 +42,21 @@ export default function Page() {
     return (
         <>
             <Opening
-                bride={
-                    invitation.couple?.namaPendekCewe ||
-                    invitation.couple?.brideName ||
-                    ""
-                }
-                groom={
-                    invitation.couple?.namaPendekCowo ||
-                    invitation.couple?.groomName ||
-                    ""
-                }
-                guest={guestName}
-                date={invitation.event?.akadDate ?? ""}
-                onOpen={() => setOpened(true)}
-            />
+                           bride={
+                               invitation.couple?.namaPendekCewe ||
+                               invitation.couple?.brideName ||
+                               ""
+                           }
+                           groom={
+                               invitation.couple?.namaPendekCowo ||
+                               invitation.couple?.groomName ||
+                               ""
+                           }
+                           guest={guestName}
+                        //    cover={invitation.coverImage}
+                           date={invitation.event?.akadDate ?? ""}
+                           onOpen={() => setOpened(true)}
+                       />
 
             {opened && <BottomNavbar />}
 
